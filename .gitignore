@@ -1,0 +1,28 @@
+# Build artifacts
+*.exe
+*.o
+*.obj
+*.lib
+*.dll
+*.pdb
+
+# IDE / OS
+.vscode/
+.vs/
+*.user
+*.suo
+Thumbs.db
+.DS_Store
+
+# Build folders
+/build/
+/bin/
+/out/
+
+# Logs and temp files
+*.log
+temp.txt
+
+# Editor backups
+*~
+*.tmp
